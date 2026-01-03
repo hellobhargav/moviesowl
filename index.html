@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="dist/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.6/css/dataTables.dataTables.min.css">
+</head>
+
+<body>
+    <section class=" container p-5">
+        <h2 class="text-center mb-5">Watch <span id="movies" data-target="1000" data-duration="2000">0</span>+ Movies
+            <span id="hours" data-target="24" data-duration="2000"></span>
+            Hours Free
+        </h2>
+        <div class="owl-carousel owl-theme">
+            <div class="item">
+                <img src="assets/alice.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="assets/andhra.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="assets/dude.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="assets/idli.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="assets/kuru.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="assets/nara.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="assets/stranger.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="assets/wed.webp" alt="">
+            </div>
+        </div>
+    </section>
+    <section class="container my-5">
+        <h2 class="text-center mb-4">Movies List</h2>
+
+        <div class="table-responsive">
+            <table id="myTable" class="table table-bordered table-striped table-hover align-middle text-center">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Movie Name</th>
+                        <th>Industry</th>
+                        <th>Genre</th>
+                        <th>Language</th>
+                        <th>Rating</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <!-- Tollywood (1–34) -->
+                    <tr>
+                        <td>1</td>
+                        <td>Baahubali: The Beginning</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>8.0</td>
+                        <td>2015</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Baahubali: The Conclusion</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>8.2</td>
+                        <td>2017</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>RRR</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>8.8</td>
+                        <td>2022</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Pushpa: The Rise</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>7.9</td>
+                        <td>2021</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Rangasthalam</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>8.4</td>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Jersey</td>
+                        <td>Tollywood</td>
+                        <td>Sports</td>
+                        <td>Telugu</td>
+                        <td>8.5</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Magadheera</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>7.7</td>
+                        <td>2009</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td>Eega</td>
+                        <td>Tollywood</td>
+                        <td>Fantasy</td>
+                        <td>Telugu</td>
+                        <td>7.8</td>
+                        <td>2012</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td>Arjun Reddy</td>
+                        <td>Tollywood</td>
+                        <td>Romance</td>
+                        <td>Telugu</td>
+                        <td>8.1</td>
+                        <td>2017</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td>Srimanthudu</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>7.5</td>
+                        <td>2015</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td>Bharat Ane Nenu</td>
+                        <td>Tollywood</td>
+                        <td>Political</td>
+                        <td>Telugu</td>
+                        <td>7.6</td>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td>Khaidi No 150</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>7.4</td>
+                        <td>2017</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td>Sarrainodu</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>6.6</td>
+                        <td>2016</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td>Gabbar Singh</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>7.2</td>
+                        <td>2012</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td>Attarintiki Daredi</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>7.8</td>
+                        <td>2013</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td>Pokiri</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>8.0</td>
+                        <td>2006</td>
+                    </tr>
+                    <tr>
+                        <td>17</td>
+                        <td>Leader</td>
+                        <td>Tollywood</td>
+                        <td>Political</td>
+                        <td>Telugu</td>
+                        <td>7.9</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>18</td>
+                        <td>Tagore</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>7.4</td>
+                        <td>2003</td>
+                    </tr>
+                    <tr>
+                        <td>19</td>
+                        <td>Oopiri</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>8.0</td>
+                        <td>2016</td>
+                    </tr>
+                    <tr>
+                        <td>20</td>
+                        <td>Happy Days</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>7.8</td>
+                        <td>2007</td>
+                    </tr>
+                    <tr>
+                        <td>21</td>
+                        <td>Janatha Garage</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>7.3</td>
+                        <td>2016</td>
+                    </tr>
+                    <tr>
+                        <td>22</td>
+                        <td>Vedam</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>8.1</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>23</td>
+                        <td>Leader</td>
+                        <td>Tollywood</td>
+                        <td>Political</td>
+                        <td>Telugu</td>
+                        <td>7.9</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>24</td>
+                        <td>Robo</td>
+                        <td>Tollywood</td>
+                        <td>Sci-Fi</td>
+                        <td>Telugu</td>
+                        <td>7.1</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>25</td>
+                        <td>Rudhramadevi</td>
+                        <td>Tollywood</td>
+                        <td>Historical</td>
+                        <td>Telugu</td>
+                        <td>7.0</td>
+                        <td>2015</td>
+                    </tr>
+                    <tr>
+                        <td>26</td>
+                        <td>Syye</td>
+                        <td>Tollywood</td>
+                        <td>Sports</td>
+                        <td>Telugu</td>
+                        <td>7.6</td>
+                        <td>2004</td>
+                    </tr>
+                    <tr>
+                        <td>27</td>
+                        <td>Vikramarkudu</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>7.7</td>
+                        <td>2006</td>
+                    </tr>
+                    <tr>
+                        <td>28</td>
+                        <td>Yuvakulu</td>
+                        <td>Tollywood</td>
+                        <td>Drama</td>
+                        <td>Telugu</td>
+                        <td>6.8</td>
+                        <td>2008</td>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>Khaleja</td>
+                        <td>Tollywood</td>
+                        <td>Fantasy</td>
+                        <td>Telugu</td>
+                        <td>7.4</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>30</td>
+                        <td>Businessman</td>
+                        <td>Tollywood</td>
+                        <td>Action</td>
+                        <td>Telugu</td>
+                        <td>7.1</td>
+                        <td>2012</td>
+                    </tr>
+                    <tr>
+                        <td>31</td>
+                        <td>Uyyala Jampala</td>
+                        <td>Tollywood</td>
+                        <td>Romance</td>
+                        <td>Telugu</td>
+                        <td>7.2</td>
+                        <td>2013</td>
+                    </tr>
+                    <tr>
+                        <td>32</td>
+                        <td>Pellichoopulu</td>
+                        <td>Tollywood</td>
+                        <td>Romance</td>
+                        <td>Telugu</td>
+                        <td>8.2</td>
+                        <td>2016</td>
+                    </tr>
+                    <tr>
+                        <td>33</td>
+                        <td>Brochevarevarura</td>
+                        <td>Tollywood</td>
+                        <td>Comedy</td>
+                        <td>Telugu</td>
+                        <td>8.0</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>34</td>
+                        <td>Agent Sai Srinivasa Athreya</td>
+                        <td>Tollywood</td>
+                        <td>Thriller</td>
+                        <td>Telugu</td>
+                        <td>8.4</td>
+                        <td>2019</td>
+                    </tr>
+
+                    <!-- Bollywood (35–67) -->
+                    <tr>
+                        <td>35</td>
+                        <td>3 Idiots</td>
+                        <td>Bollywood</td>
+                        <td>Comedy</td>
+                        <td>Hindi</td>
+                        <td>8.4</td>
+                        <td>2009</td>
+                    </tr>
+                    <tr>
+                        <td>36</td>
+                        <td>Dangal</td>
+                        <td>Bollywood</td>
+                        <td>Sports</td>
+                        <td>Hindi</td>
+                        <td>8.4</td>
+                        <td>2016</td>
+                    </tr>
+                    <tr>
+                        <td>37</td>
+                        <td>PK</td>
+                        <td>Bollywood</td>
+                        <td>Comedy</td>
+                        <td>Hindi</td>
+                        <td>8.1</td>
+                        <td>2014</td>
+                    </tr>
+                    <tr>
+                        <td>38</td>
+                        <td>Lagaan</td>
+                        <td>Bollywood</td>
+                        <td>Drama</td>
+                        <td>Hindi</td>
+                        <td>8.1</td>
+                        <td>2001</td>
+                    </tr>
+                    <tr>
+                        <td>39</td>
+                        <td>Chak De India</td>
+                        <td>Bollywood</td>
+                        <td>Sports</td>
+                        <td>Hindi</td>
+                        <td>8.2</td>
+                        <td>2007</td>
+                    </tr>
+                    <tr>
+                        <td>40</td>
+                        <td>Andhadhun</td>
+                        <td>Bollywood</td>
+                        <td>Thriller</td>
+                        <td>Hindi</td>
+                        <td>8.3</td>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <td>41</td>
+                        <td>Drishyam</td>
+                        <td>Bollywood</td>
+                        <td>Thriller</td>
+                        <td>Hindi</td>
+                        <td>8.2</td>
+                        <td>2015</td>
+                    </tr>
+                    <tr>
+                        <td>42</td>
+                        <td>Gully Boy</td>
+                        <td>Bollywood</td>
+                        <td>Drama</td>
+                        <td>Hindi</td>
+                        <td>7.9</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>43</td>
+                        <td>Bajrangi Bhaijaan</td>
+                        <td>Bollywood</td>
+                        <td>Drama</td>
+                        <td>Hindi</td>
+                        <td>8.0</td>
+                        <td>2015</td>
+                    </tr>
+                    <tr>
+                        <td>44</td>
+                        <td>Pathaan</td>
+                        <td>Bollywood</td>
+                        <td>Action</td>
+                        <td>Hindi</td>
+                        <td>6.7</td>
+                        <td>2023</td>
+                    </tr>
+                    <tr>
+                        <td>45</td>
+                        <td>War</td>
+                        <td>Bollywood</td>
+                        <td>Action</td>
+                        <td>Hindi</td>
+                        <td>6.5</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>46</td>
+                        <td>Kesari</td>
+                        <td>Bollywood</td>
+                        <td>War</td>
+                        <td>Hindi</td>
+                        <td>7.4</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>47</td>
+                        <td>Raazi</td>
+                        <td>Bollywood</td>
+                        <td>Thriller</td>
+                        <td>Hindi</td>
+                        <td>7.7</td>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <td>48</td>
+                        <td>Queen</td>
+                        <td>Bollywood</td>
+                        <td>Drama</td>
+                        <td>Hindi</td>
+                        <td>8.2</td>
+                        <td>2014</td>
+                    </tr>
+                    <tr>
+                        <td>49</td>
+                        <td>Barfi</td>
+                        <td>Bollywood</td>
+                        <td>Romance</td>
+                        <td>Hindi</td>
+                        <td>8.1</td>
+                        <td>2012</td>
+                    </tr>
+                    <tr>
+                        <td>50</td>
+                        <td>Rockstar</td>
+                        <td>Bollywood</td>
+                        <td>Romance</td>
+                        <td>Hindi</td>
+                        <td>7.8</td>
+                        <td>2011</td>
+                    </tr>
+                    <tr>
+                        <td>51</td>
+                        <td>Kal Ho Naa Ho</td>
+                        <td>Bollywood</td>
+                        <td>Romance</td>
+                        <td>Hindi</td>
+                        <td>7.9</td>
+                        <td>2003</td>
+                    </tr>
+                    <tr>
+                        <td>52</td>
+                        <td>Don</td>
+                        <td>Bollywood</td>
+                        <td>Action</td>
+                        <td>Hindi</td>
+                        <td>7.1</td>
+                        <td>2006</td>
+                    </tr>
+                    <tr>
+                        <td>53</td>
+                        <td>Munna Bhai MBBS</td>
+                        <td>Bollywood</td>
+                        <td>Comedy</td>
+                        <td>Hindi</td>
+                        <td>8.1</td>
+                        <td>2003</td>
+                    </tr>
+                    <tr>
+                        <td>54</td>
+                        <td>Swades</td>
+                        <td>Bollywood</td>
+                        <td>Drama</td>
+                        <td>Hindi</td>
+                        <td>8.2</td>
+                        <td>2004</td>
+                    </tr>
+                    <tr>
+                        <td>55</td>
+                        <td>Taare Zameen Par</td>
+                        <td>Bollywood</td>
+                        <td>Drama</td>
+                        <td>Hindi</td>
+                        <td>8.4</td>
+                        <td>2007</td>
+                    </tr>
+                    <tr>
+                        <td>56</td>
+                        <td>Bhool Bhulaiyaa</td>
+                        <td>Bollywood</td>
+                        <td>Comedy</td>
+                        <td>Hindi</td>
+                        <td>7.4</td>
+                        <td>2007</td>
+                    </tr>
+                    <tr>
+                        <td>57</td>
+                        <td>Kabir Singh</td>
+                        <td>Bollywood</td>
+                        <td>Romance</td>
+                        <td>Hindi</td>
+                        <td>7.1</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>58</td>
+                        <td>Uri: The Surgical Strike</td>
+                        <td>Bollywood</td>
+                        <td>War</td>
+                        <td>Hindi</td>
+                        <td>8.2</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>59</td>
+                        <td>Special 26</td>
+                        <td>Bollywood</td>
+                        <td>Thriller</td>
+                        <td>Hindi</td>
+                        <td>8.0</td>
+                        <td>2013</td>
+                    </tr>
+                    <tr>
+                        <td>60</td>
+                        <td>Badhaai Ho</td>
+                        <td>Bollywood</td>
+                        <td>Comedy</td>
+                        <td>Hindi</td>
+                        <td>8.0</td>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <td>61</td>
+                        <td>Tanu Weds Manu</td>
+                        <td>Bollywood</td>
+                        <td>Romance</td>
+                        <td>Hindi</td>
+                        <td>7.6</td>
+                        <td>2011</td>
+                    </tr>
+                    <tr>
+                        <td>62</td>
+                        <td>Drishyam 2</td>
+                        <td>Bollywood</td>
+                        <td>Thriller</td>
+                        <td>Hindi</td>
+                        <td>8.3</td>
+                        <td>2022</td>
+                    </tr>
+                    <tr>
+                        <td>63</td>
+                        <td>OMG</td>
+                        <td>Bollywood</td>
+                        <td>Comedy</td>
+                        <td>Hindi</td>
+                        <td>8.1</td>
+                        <td>2012</td>
+                    </tr>
+                    <tr>
+                        <td>64</td>
+                        <td>Veer-Zaara</td>
+                        <td>Bollywood</td>
+                        <td>Romance</td>
+                        <td>Hindi</td>
+                        <td>7.8</td>
+                        <td>2004</td>
+                    </tr>
+                    <tr>
+                        <td>65</td>
+                        <td>DDLJ</td>
+                        <td>Bollywood</td>
+                        <td>Romance</td>
+                        <td>Hindi</td>
+                        <td>8.0</td>
+                        <td>1995</td>
+                    </tr>
+                    <tr>
+                        <td>66</td>
+                        <td>Krrish</td>
+                        <td>Bollywood</td>
+                        <td>Sci-Fi</td>
+                        <td>Hindi</td>
+                        <td>6.4</td>
+                        <td>2006</td>
+                    </tr>
+                    <tr>
+                        <td>67</td>
+                        <td>Ghajini</td>
+                        <td>Bollywood</td>
+                        <td>Action</td>
+                        <td>Hindi</td>
+                        <td>7.3</td>
+                        <td>2008</td>
+                    </tr>
+
+                    <!-- Hollywood (68–100) -->
+                    <tr>
+                        <td>68</td>
+                        <td>The Dark Knight</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>9.0</td>
+                        <td>2008</td>
+                    </tr>
+                    <tr>
+                        <td>69</td>
+                        <td>Inception</td>
+                        <td>Hollywood</td>
+                        <td>Sci-Fi</td>
+                        <td>English</td>
+                        <td>8.8</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>70</td>
+                        <td>Interstellar</td>
+                        <td>Hollywood</td>
+                        <td>Sci-Fi</td>
+                        <td>English</td>
+                        <td>8.6</td>
+                        <td>2014</td>
+                    </tr>
+                    <tr>
+                        <td>71</td>
+                        <td>Avengers: Endgame</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>8.4</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>72</td>
+                        <td>Titanic</td>
+                        <td>Hollywood</td>
+                        <td>Romance</td>
+                        <td>English</td>
+                        <td>7.9</td>
+                        <td>1997</td>
+                    </tr>
+                    <tr>
+                        <td>73</td>
+                        <td>Gladiator</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>8.5</td>
+                        <td>2000</td>
+                    </tr>
+                    <tr>
+                        <td>74</td>
+                        <td>Joker</td>
+                        <td>Hollywood</td>
+                        <td>Drama</td>
+                        <td>English</td>
+                        <td>8.4</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>75</td>
+                        <td>Forrest Gump</td>
+                        <td>Hollywood</td>
+                        <td>Drama</td>
+                        <td>English</td>
+                        <td>8.8</td>
+                        <td>1994</td>
+                    </tr>
+                    <tr>
+                        <td>76</td>
+                        <td>The Matrix</td>
+                        <td>Hollywood</td>
+                        <td>Sci-Fi</td>
+                        <td>English</td>
+                        <td>8.7</td>
+                        <td>1999</td>
+                    </tr>
+                    <tr>
+                        <td>77</td>
+                        <td>Fight Club</td>
+                        <td>Hollywood</td>
+                        <td>Drama</td>
+                        <td>English</td>
+                        <td>8.8</td>
+                        <td>1999</td>
+                    </tr>
+                    <tr>
+                        <td>78</td>
+                        <td>Avatar</td>
+                        <td>Hollywood</td>
+                        <td>Sci-Fi</td>
+                        <td>English</td>
+                        <td>7.8</td>
+                        <td>2009</td>
+                    </tr>
+                    <tr>
+                        <td>79</td>
+                        <td>Infinity War</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>8.4</td>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <td>80</td>
+                        <td>Iron Man</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>7.9</td>
+                        <td>2008</td>
+                    </tr>
+                    <tr>
+                        <td>81</td>
+                        <td>Doctor Strange</td>
+                        <td>Hollywood</td>
+                        <td>Fantasy</td>
+                        <td>English</td>
+                        <td>7.5</td>
+                        <td>2016</td>
+                    </tr>
+                    <tr>
+                        <td>82</td>
+                        <td>Thor</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>7.0</td>
+                        <td>2011</td>
+                    </tr>
+                    <tr>
+                        <td>83</td>
+                        <td>Logan</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>8.1</td>
+                        <td>2017</td>
+                    </tr>
+                    <tr>
+                        <td>84</td>
+                        <td>Batman Begins</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>8.2</td>
+                        <td>2005</td>
+                    </tr>
+                    <tr>
+                        <td>85</td>
+                        <td>Man of Steel</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>7.0</td>
+                        <td>2013</td>
+                    </tr>
+                    <tr>
+                        <td>86</td>
+                        <td>Justice League</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>6.5</td>
+                        <td>2017</td>
+                    </tr>
+                    <tr>
+                        <td>87</td>
+                        <td>The Prestige</td>
+                        <td>Hollywood</td>
+                        <td>Drama</td>
+                        <td>English</td>
+                        <td>8.5</td>
+                        <td>2006</td>
+                    </tr>
+                    <tr>
+                        <td>88</td>
+                        <td>Django Unchained</td>
+                        <td>Hollywood</td>
+                        <td>Drama</td>
+                        <td>English</td>
+                        <td>8.4</td>
+                        <td>2012</td>
+                    </tr>
+                    <tr>
+                        <td>89</td>
+                        <td>Shutter Island</td>
+                        <td>Hollywood</td>
+                        <td>Thriller</td>
+                        <td>English</td>
+                        <td>8.2</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>90</td>
+                        <td>Se7en</td>
+                        <td>Hollywood</td>
+                        <td>Thriller</td>
+                        <td>English</td>
+                        <td>8.6</td>
+                        <td>1995</td>
+                    </tr>
+                    <tr>
+                        <td>91</td>
+                        <td>Mad Max: Fury Road</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>8.1</td>
+                        <td>2015</td>
+                    </tr>
+                    <tr>
+                        <td>92</td>
+                        <td>Gravity</td>
+                        <td>Hollywood</td>
+                        <td>Sci-Fi</td>
+                        <td>English</td>
+                        <td>7.7</td>
+                        <td>2013</td>
+                    </tr>
+                    <tr>
+                        <td>93</td>
+                        <td>The Godfather</td>
+                        <td>Hollywood</td>
+                        <td>Crime</td>
+                        <td>English</td>
+                        <td>9.2</td>
+                        <td>1972</td>
+                    </tr>
+                    <tr>
+                        <td>94</td>
+                        <td>The Godfather Part II</td>
+                        <td>Hollywood</td>
+                        <td>Crime</td>
+                        <td>English</td>
+                        <td>9.0</td>
+                        <td>1974</td>
+                    </tr>
+                    <tr>
+                        <td>95</td>
+                        <td>Scarface</td>
+                        <td>Hollywood</td>
+                        <td>Crime</td>
+                        <td>English</td>
+                        <td>8.3</td>
+                        <td>1983</td>
+                    </tr>
+                    <tr>
+                        <td>96</td>
+                        <td>Whiplash</td>
+                        <td>Hollywood</td>
+                        <td>Drama</td>
+                        <td>English</td>
+                        <td>8.5</td>
+                        <td>2014</td>
+                    </tr>
+                    <tr>
+                        <td>97</td>
+                        <td>The Social Network</td>
+                        <td>Hollywood</td>
+                        <td>Drama</td>
+                        <td>English</td>
+                        <td>7.7</td>
+                        <td>2010</td>
+                    </tr>
+                    <tr>
+                        <td>98</td>
+                        <td>Parasite</td>
+                        <td>Hollywood</td>
+                        <td>Thriller</td>
+                        <td>English</td>
+                        <td>8.6</td>
+                        <td>2019</td>
+                    </tr>
+                    <tr>
+                        <td>99</td>
+                        <td>Black Panther</td>
+                        <td>Hollywood</td>
+                        <td>Action</td>
+                        <td>English</td>
+                        <td>7.3</td>
+                        <td>2018</td>
+                    </tr>
+                    <tr>
+                        <td>100</td>
+                        <td>Oppenheimer</td>
+                        <td>Hollywood</td>
+                        <td>Biography</td>
+                        <td>English</td>
+                        <td>8.5</td>
+                        <td>2023</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <script src="jquery-3.7.1.min.js"></script>
+    <script src="dist/owl.carousel.min.js"></script>
+    <script src="counterup.js"></script>
+    <script src="https://cdn.datatables.net/2.3.6/js/dataTables.min.js"></script>
+    <script>
+        $('#myTable').DataTable();
+        $('#movies').counterUp()
+        $('#hours').counterUp()
+        $('.owl-carousel').owlCarousel({
+            loop: true,
+            nav: true,
+            margin: 10,
+            autoplay: true,
+            autoplayTimeout: 1000,
+            autoplayHoverPause: true,
+            responsive: {
+                0: {
+                    items: 2
+                },
+                600: {
+                    items: 3
+                },
+                1000: {
+                    items: 5
+                }
+            }
+        })
+    </script>
+</body>
+
+</html>
